@@ -1,0 +1,19 @@
+use manju_cse
+create table user(
+id int,
+name varchar(50),
+email varchar(50),
+mobile varchar(50)
+)
+
+insert into user(id,name,email,mobile)
+values
+(1,'test','test@gmail.com','123456789'),
+(2,'test2','test2@gmail.com','123456787'),
+(3,'test3','test3@gmail.com','1234567865')
+
+create table user(
+id int not null,
+name varchar(30),
+primary key(id)
+)
